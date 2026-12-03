@@ -6,10 +6,11 @@ abstract: "Sun'iy intellekt tizimlarining fundamental nazariy asoslari, matemati
 authors:
   - family-names: "Yagafarov"
     given-names: "Dinmuhammad"
-version: 1.0.0
+version: "sia"
+doi: https://zenodo.org/records/24778233
 date-released: 2026-12-03
-url: "https://github.com"
-repository-code: "https://github.com"
+url: "https://github.com/Yagafarov/sia"
+repository-code: "https://github.com/Yagafarov/sia"
 license: CC-BY-4.0
 keywords:
   - "artificial-intelligence"

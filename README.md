@@ -60,6 +60,10 @@ Agar ushbu o‘quv qo‘llanmadan o‘z ilmiy ishingiz yoki loyihangizda foydala
   author    = {Yagafarov, Dinmuhammad},
   title     = {Sun'iy intellekt asoslari (SIA): Tafakkur algoritmlari va hisoblash paradigmalari},
   year      = {2026},
-  url       = {https://github.com}
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24778233},
+  url       = {https://doi.org},
+  note      = {GitHub repository: \url{https://github.com/Yagafarov/sia}}
 }
+
 ```
