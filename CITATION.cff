@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Ushbu o'quv-uslubiy majmua va dasturiy materiallardan ilmiy yoki ta'limiy maqsadlarda foydalanganda quyidagi manbaga havola bering:"
+type: book
+title: "Sun'iy intellekt asoslari (SIA): Tafakkur algoritmlari va hisoblash paradigmalari"
+abstract: "Sun'iy intellekt tizimlarining fundamental nazariy asoslari, matematik modellari, klassik va zamonaviy algoritmlarini o'z ichiga olgan ochiq akademik o'quv qo'llanma."
+authors:
+  - family-names: "Yagafarov"
+    given-names: "Dinmuhammad"
+version: 1.0.0
+date-released: 2026-12-03
+url: "https://github.com"
+repository-code: "https://github.com"
+license: CC-BY-4.0
+keywords:
+  - "artificial-intelligence"
+  - "machine-learning"
+  - "deep-learning"
+  - "computer-science"
+  - "uzbek-language"
+  - "open-educational-resources"
